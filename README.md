@@ -4,6 +4,6 @@
 
 ## Sobre min
 
-- ✨ Criando bombas desde 2022
+- ✨ Criando projetos desde 2022
 - 📚 Eu estou aprendendo inglês <img src="https://cdn-icons-png.flaticon.com/128/197/197484.png" width="17" />  e PHP
-- 🎲 E ... eu gosto de jogar minecraft
+
